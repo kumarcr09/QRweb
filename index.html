@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enter ID</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            text-align:center;
+            margin-top:100px;
+        }
+
+        input{
+            padding:10px;
+            width:250px;
+            font-size:20px;
+        }
+
+        button{
+            padding:10px 20px;
+            font-size:20px;
+            margin-top:20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Enter Your ID</h1>
+
+    <input type="number" id="userId" placeholder="Enter ID">
+
+    <br>
+
+    <button onclick="submitId()">
+        Submit
+    </button>
+
+    <h2 id="result"></h2>
+
+    <script>
+
+        function submitId(){
+
+            let id =
+                document.getElementById("userId").value;
+
+            document.getElementById("result")
+                .innerHTML =
+                "Your ID is: " + id;
+        }
+
+    </script>
+
+</body>
+</html>
